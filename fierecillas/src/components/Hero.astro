@@ -23,7 +23,7 @@ const { data } = Astro.props;
 			<!-- Badge superior -->
 			<div class="inline-flex items-center px-4 py-2 rounded-full bg-white/20 backdrop-blur-md text-white font-bold text-xs sm:text-sm mb-6 sm:mb-8 border border-white/50 shadow-[0_0_15px_rgba(255,255,255,0.3)] hover:scale-105 transition-transform">
 				<span class="flex h-2.5 w-2.5 rounded-full bg-brand-green-400 mr-2 animate-pulse flex-shrink-0"></span>
-				Tienda & Peluquería Canina · {data.city}
+				Tienda de Mascotas · {data.city}
 			</div>
 
 			<!-- Título -->
@@ -36,7 +36,7 @@ const { data } = Astro.props;
 
 			<!-- Subtítulo -->
 			<p class="text-lg sm:text-2xl text-white font-medium mb-8 sm:mb-10 max-w-xl leading-relaxed drop-shadow-lg text-glow-accent">
-				Peluquería profesional y tienda especializada en alimentación y accesorios para mascotas. Trato cercano y personalizado.
+				Especialistas en alimentación y accesorios para tu mascota. Trato cercano y asesoramiento personalizado.
 			</p>
 
 			<!-- Botones CTA -->
@@ -53,10 +53,10 @@ const { data } = Astro.props;
 					Pedir cita por WhatsApp
 				</a>
 				<a
-					href="#servicios"
+					href="#tienda"
 					class="inline-flex justify-center items-center px-6 sm:px-8 py-3.5 sm:py-4 text-sm sm:text-base font-semibold rounded-full text-white bg-zinc-900/10 hover:bg-zinc-900/20 border border-white/30 backdrop-blur-sm transition-all duration-300"
 				>
-					Ver servicios
+					Ver catálogo
 				</a>
 			</div>
 
@@ -80,8 +80,8 @@ const { data } = Astro.props;
 
 	<!-- Flecha scroll -->
 	<div class="absolute bottom-6 sm:bottom-8 left-1/2 -translate-x-1/2 z-20 animate-bounce">
-		<a href="#servicios" class="flex flex-col items-center text-white/50 hover:text-white/80 transition-colors">
-			<span class="text-[10px] sm:text-xs mb-1 sm:mb-2 uppercase tracking-widest">Ver más</span>
+		<a href="#tienda" class="flex flex-col items-center text-white/50 hover:text-white/80 transition-colors">
+			<span class="text-[10px] sm:text-xs mb-1 sm:mb-2 uppercase tracking-widest">Ver catálogo</span>
 			<svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
 		</a>
 	</div>
